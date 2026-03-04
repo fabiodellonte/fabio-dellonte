@@ -1,6 +1,7 @@
-import { Moon, Sun, FileDown } from "lucide-react";
+import { Moon, Sun, FileDown, Settings, Languages } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { LanguageSwitcher } from "./LanguageSwitcher";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { Switch } from "@/components/ui/switch";
 import { useSettings } from "@/contexts/SettingsContext";
 import jsPDF from "jspdf";
 
@@ -8,15 +9,27 @@ const translations = {
   en: {
     downloadCV: "Download Resume",
     lastUpdate: "Last update",
+    settings: "Settings",
+    settingsDescription: "Customize language and appearance preferences.",
+    appearance: "Appearance",
+    language: "Language",
+    darkMode: "Dark mode",
+    lightMode: "Light mode",
   },
   it: {
     downloadCV: "Scarica CV",
     lastUpdate: "Ultimo aggiornamento",
+    settings: "Impostazioni",
+    settingsDescription: "Personalizza lingua e aspetto dell'interfaccia.",
+    appearance: "Aspetto",
+    language: "Lingua",
+    darkMode: "Modalità scura",
+    lightMode: "Modalità chiara",
   },
 };
 
 export const TopControls = () => {
-  const { language, theme, setTheme } = useSettings();
+  const { language, setLanguage, theme, setTheme } = useSettings();
   const t = translations[language];
   const lastUpdate = "12/02/2026";
 
@@ -108,18 +121,59 @@ export const TopControls = () => {
         <span className="hidden md:inline-flex">{t.downloadCV}</span>
         <span className="md:hidden">{language === "en" ? "Resume" : "CV"}</span>
       </Button>
-      <LanguageSwitcher />
-      <Button
-        variant="ghost"
-        size="icon"
-        onClick={() => setTheme(theme === "light" ? "dark" : "light")}
-      >
-        {theme === "light" ? (
-          <Moon className="h-5 w-5" />
-        ) : (
-          <Sun className="h-5 w-5" />
-        )}
-      </Button>
+
+      <Dialog>
+        <DialogTrigger asChild>
+          <Button
+            variant="ghost"
+            size="icon"
+            aria-label="Open settings"
+            className="border border-white/25 bg-slate-900/80 text-white hover:bg-slate-800 hover:text-white"
+          >
+            <Settings className="h-5 w-5" strokeWidth={2.2} />
+          </Button>
+        </DialogTrigger>
+        <DialogContent className="border-white/15 bg-slate-950/95 text-white shadow-2xl backdrop-blur-xl sm:max-w-md">
+          <DialogHeader>
+            <DialogTitle className="text-white">{t.settings}</DialogTitle>
+            <DialogDescription className="text-slate-300">{t.settingsDescription}</DialogDescription>
+          </DialogHeader>
+
+          <div className="space-y-4">
+            <div className="rounded-xl border border-white/15 bg-slate-900/70 p-4">
+              <div className="mb-3 flex items-center gap-2 text-sm font-medium text-slate-100">
+                <Moon className="h-4 w-4" strokeWidth={2.2} />
+                {t.appearance}
+              </div>
+              <Button
+                variant="outline"
+                className="w-full justify-between border-white/20 bg-slate-950/80 text-white hover:bg-slate-800"
+                onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+              >
+                <span>{theme === "light" ? t.lightMode : t.darkMode}</span>
+                {theme === "light" ? <Moon className="h-4 w-4" strokeWidth={2.2} /> : <Sun className="h-4 w-4" strokeWidth={2.2} />}
+              </Button>
+            </div>
+
+            <div className="rounded-xl border border-white/15 bg-slate-900/70 p-4">
+              <div className="mb-3 flex items-center gap-2 text-sm font-medium text-slate-100">
+                <Languages className="h-4 w-4" strokeWidth={2.2} />
+                {t.language}
+              </div>
+              <div className="flex items-center justify-between rounded-lg border border-white/15 bg-slate-950/70 px-3 py-2">
+                <span className="text-sm text-slate-200">IT / EN</span>
+                <Switch
+                  id="language-switch"
+                  checked={language === "it"}
+                  onCheckedChange={(checked) => {
+                    setLanguage(checked ? "it" : "en");
+                  }}
+                />
+              </div>
+            </div>
+          </div>
+        </DialogContent>
+      </Dialog>
     </div>
   );
 };
