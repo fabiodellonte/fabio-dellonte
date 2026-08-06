@@ -18,7 +18,7 @@ const translations = {
 export const TopControls = () => {
   const { language, theme, setTheme } = useSettings();
   const t = translations[language];
-  const lastUpdate = "12/02/2026";
+  const lastUpdate = "06/08/2026";
 
   const normalizeMarkdownLine = (line: string) => {
     const trimmed = line.trim();
