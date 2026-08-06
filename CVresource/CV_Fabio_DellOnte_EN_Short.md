@@ -1,64 +1,61 @@
 # Fabio Dell'Onte
 
-📧 **fabiodellonte@gmail.com**  
-📱 **+39 329 748 8632**  
-📍 Pesaro, Marche, Italy  
-🎂 03/02/1982  
-🔗 LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
-🔗 GitHub: <https://github.com/fabiodellonte>
+Email: **fabiodellonte@gmail.com**  
+Phone: **+39 329 748 8632**  
+Pesaro, Marche, Italy  
+03/02/1982  
+LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
+GitHub: <https://github.com/fabiodellonte>
 
 ---
 
 ## About Me
-I’m an optimistic and life-loving person who believes in balancing professional dedication with the joy of living.  
-I love challenges and keep a positive approach in life. When needed, I can be extremely focused and determined, channeling all my energy into achieving goals.  
-I strongly believe in people and their potential, always trying to bring out the best in those around me.  
-Above all, I value truth, transparency, and integrity—cornerstones of both personal and professional relationships.  
-Passionate about technology and innovation, with 15+ years of experience in software development and team leadership.  
-I stay hands-on in the field, often prototyping solutions before transferring knowledge and responsibility to the team.
+I am an optimistic, life-loving person who believes in balancing professional dedication with the joy of living. I welcome challenges with a positive attitude and, when needed, I can be highly focused and determined. I believe in people and their potential, and I try to bring out the best in those who work with me. Truth, transparency, and integrity are fundamental references in both my personal and professional relationships.
+
+I am passionate about technology and innovation and have more than 18 years of experience in software development and technical team leadership. I remain hands-on, reviewing code and architectures, prototyping solutions, and developing automation before transferring knowledge and responsibility to the team.
 
 ---
 
-## Experience (Biesse · 2007–Today)
-- **Software Operations Manager** (2023–Now): SDLC/ALM, CI/CD, SCM, SW protection, cloud infra, vendors, tech coordination.  
-- **Process & Test Manager** (2016–2022): ALM processes, test automation, cloud integrations, infra tooling, team coordination.  
-- **Software Team Leader** (2012–2016): CAD/CAM (glass/stone), post processors, QA, demos/trade shows.  
-- **Software Developer** (2007–2012): ModuleWorks 5-axis integration, CAM toolpath, diagnostics, performance tuning.
+## Experience (Biesse · 2007-Present)
+- **Software Quality Manager** (Aug 2023-Present): evolution of development, testing, and delivery processes; Azure DevOps and SCM governance; Git, DevOps, and AI programs; growth of technical teams in Italy and India.  
+- **Software Operations Manager** (Jan-Jul 2023): SDLC/ALM, CI/CD, SCM, software protection, cloud infrastructure, and technical relationships.  
+- **Process & Test Manager** (2016-2022): ALM processes, test automation, cloud integrations, infrastructure tooling, and technical coordination.  
+- **Software Team Leader** (2012-2016): technical management of CAD/CAM products for glass and stone, post processors, validation, and QA.  
+- **Software Developer** (2007-2012): ModuleWorks 5-axis integration, CAM toolpaths, diagnostics, and performance tuning.
 
 ---
 
 ## Skills
 **Languages:** C#, C++, C, Python, TypeScript, PowerShell, .NET, STL, Qt  
-**DevOps/Tools:** Windows, Linux, Azure, Azure DevOps, Jenkins, Git/GitHub/SVN/TFVC, Docker, YAML, SQL, JSON, XML  
-**Focus:** CAD/CAM, Windows Desktop/Services, Remote Services, Troubleshooting, Process Automation, Web Apps, OpenGL  
+**DevOps/Tooling:** Azure DevOps, Git/GitHub, TFVC, SVN, Jenkins, CI/CD, Windows, Linux, Docker, YAML, SQL, JSON, XML  
+**Quality & Processes:** SDLC, ALM, SCM, Azure DevOps Test Plans, test cases, regression testing, process automation  
+**Focus:** CAD/CAM, Windows applications and services, remote services, troubleshooting, installers, software protection  
 **Data/Analytics:** Elastic Stack, Power BI, Excel  
-**IDEs:** VS 2022, VS Code, Cursor AI  
-**AI & ML:** Ollama, OpenAI ChatGPT/API, Claude, LLaMA, Microsoft Phi
+**AI:** OpenAI Codex, ChatGPT/API, LLM integration, MCP, Ollama, prompt engineering
 
 ---
 
 ## Education
-MSc in Computer Science – Univ. of Bologna, 110/110 with honors (2005–2007) – Thesis: “Adaptive Tessellation for Subdivision Surfaces in XCSubd”  
-BSc in Applied Computer Science – Univ. of Urbino, 109/110 (2001–2004) · ITIS “E. Mattei” Urbino, 100/100 (1996–2001)
+MSc in Computer Science - University of Bologna, **110/110 cum laude** (2005-2007) - Thesis: *Adaptive Tessellation for Subdivision Surfaces in XCSubd*  
+BSc in Applied Computer Science - University of Urbino, **109/110** (2001-2004) · ITIS “E. Mattei” Urbino, **100/100** (1996-2001)
 
 ---
 
 ## Selected Key Projects
-- **Kaos Cloud Connectivity** (2023–): TS/Node + React, WSS, Nginx, Elastic APM  
-- **Monitoring Platform** (2019–): C# plug-in agent + Elastic, 24/7 observability  
-- **GenAI & LLM Suite** (2024–): GPT/LLM integration, RAG, CI/CD  
-- **License Protection Suite** (2012–): HASP HW → PNG-based SW licensing, LKLib in C#  
-- **Cloud Installer (VS-like)** (2019–): unified launcher, retry/checksum, faster setup  
-- **Test Automation & VM Farm** (2015–): C#/C++ framework, coverage, VM orchestration  
-- **DevOps Integration Bridge** (2018–): Salesforce–Teamcenter–ADO sync, +187 h/year saved  
-- **TimeBridge (ADO → Oracle OTL)** (2020–): auto time export, ~4,000 h/year saved  
-- **Internal Package Manager** (2016–): 280+ modules, <2s dependency resolution  
-- **Release Notes Portal** (2022–): markdown → nightly site, search & feedback  
-- **SDLC Process Automation** (2018–): 100% process adoption, audit-ready  
-- **Energy Monitoring (OPC UA)** (2024–): historic KPI base for efficiency analysis  
-- **Process-Rules Validator** (2016–): 30+ nightly rules, proactive corrections
+- **B_ASG Development Process** (2025-): new Azure DevOps workflow, Work Item and Test Case automation, used by about 45 people.
+- **Git Migration & Package Management** (2025-2026): coordination of 150+ solution migrations and recursive dependency branching.
+- **Biesse AI - Server Platform** (2025-): AI chat, application tools, Knowledge, persistence, metering, benchmarks, and performance analysis.
+- **Jenkins Decommissioning** (2025-2026): PLC source and pipeline migration from Windows 7 to Azure DevOps.
+- **Test & QA Process Evolution** (2025-): Test Plans, reusable test cases, and regression campaigns.
+- **AI Adoption & Codex** (2025-): survey, individual feedback collection, and Codex introduction for the development team.
+- **Monitoring Platform** (2019-): C# plug-in agent and Elastic for product telemetry and diagnostics.
+- **Test Automation & VM Farm** (2015-): C#/C++ framework, code coverage, and distributed test orchestration.
+- **Internal Package Manager** (2016-): versioned management of hundreds of components and dependencies.
+- **Release Planning & Orchestration** (2017-): release calendar, branching, Test Plans, and automated release notes.
+- **License Protection Suite** (2012-): transition from hardware dongles to software licensing.
+- **DevOps Integration Bridge** (2018-): Salesforce, Teamcenter, and Azure DevOps integration.
 
 ---
 
 ## Languages & Interests
-Italian (native) · English (intermediate) · Family, team/personal growth, tech, automation, AI, running
+Italian native · English intermediate, used in international team coordination · Family, personal and team growth, technology, automation, AI, running

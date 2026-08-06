@@ -16,6 +16,7 @@ import {
   GitBranch,
   Cloud,
   BrainCircuit,
+  Lock,
 } from "lucide-react";
 
 type Project = {
@@ -23,11 +24,20 @@ type Project = {
   subtitle: string;
   description: string;
   demo?: string;
-  source: string;
+  source?: string;
+  private?: boolean;
   tags: string[];
 };
 
 const projects: Project[] = [
+  {
+    title: "My Second Brain",
+    subtitle: "Private Personal Knowledge System",
+    description:
+      "A private, Git-backed Obsidian knowledge system that organizes diary entries, personal timelines, people, projects, archives, and actionable notes. It includes repeatable automation pipelines for importing, linking, enriching, and maintaining information while keeping sensitive source data private.",
+    private: true,
+    tags: ["#Obsidian", "#SecondBrain", "#Automation", "#Python", "#KnowledgeGraph", "#Git", "#AI"],
+  },
   {
     title: "Chess 3D with React",
     subtitle: "3D Chess Game",
@@ -61,14 +71,6 @@ const projects: Project[] = [
       "Web chat interface connected to the API gateway, with model selection, typing indicator, timestamped messages, and user settings.",
     source: "https://github.com/fabiodellonte/docker-ollama-chat",
     tags: ["#Docker", "#WebUI", "#Chat", "#JavaScript", "#UX"],
-  },
-  {
-    title: "PersonalKnowledge",
-    subtitle: "Knowledge Automation Vault",
-    description:
-      "Git-backed Obsidian knowledge system with automation pipelines for diary backfill, linking, and archive generation.",
-    source: "https://github.com/fabiodellonte/PersonalKnowledge",
-    tags: ["#Obsidian", "#Automation", "#Python", "#KnowledgeGraph", "#Git"],
   },
   {
     title: "Citizen Ticket Hub",
@@ -134,7 +136,10 @@ export const Portfolio = () => {
               }}
             >
               <CardHeader>
-                <CardTitle className="text-xl">{project.title}</CardTitle>
+                <CardTitle className="text-xl flex items-center gap-2">
+                  {project.title}
+                  {project.private && <Lock className="w-4 h-4 text-muted-foreground" aria-label="Private repository" />}
+                </CardTitle>
                 <CardDescription>{project.subtitle}</CardDescription>
               </CardHeader>
               <CardContent className="space-y-2">
@@ -152,6 +157,11 @@ export const Portfolio = () => {
                   ))}
                 </div>
                 <div className="flex gap-2 flex-wrap">
+                  {project.private && (
+                    <span className="text-sm text-muted-foreground flex items-center gap-1">
+                      <Lock className="w-3 h-3" /> Private repository
+                    </span>
+                  )}
                   {project.demo && (
                     <a
                       href={project.demo}
@@ -162,14 +172,16 @@ export const Portfolio = () => {
                       Live Demo
                     </a>
                   )}
-                  <a
-                    href={project.source}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm underline hover:text-primary"
-                  >
-                    Source Code
-                  </a>
+                  {project.source && (
+                    <a
+                      href={project.source}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm underline hover:text-primary"
+                    >
+                      Source Code
+                    </a>
+                  )}
                 </div>
               </CardContent>
             </Card>

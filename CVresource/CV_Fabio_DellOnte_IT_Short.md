@@ -1,67 +1,61 @@
 # Fabio Dell'Onte
 
-📧 **fabiodellonte@gmail.com**  
-📱 **+39 329 748 8632**  
-📍 Pesaro, Marche, Italia  
-🎂 03/02/1982  
-🔗 LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
-🔗 GitHub: <https://github.com/fabiodellonte>
+Email: **fabiodellonte@gmail.com**  
+Telefono: **+39 329 748 8632**  
+Pesaro, Marche, Italia  
+03/02/1982  
+LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
+GitHub: <https://github.com/fabiodellonte>
 
 ---
 
 ## Chi Sono
-Sono una persona ottimista e amante della vita, che crede nell'equilibrio tra dedizione professionale e gioia di vivere. 
-Amo le sfide mantenendo sempre un approccio positivo alla vita. Quando la situazione lo richiede, so essere estremamente determinato e concentrato, 
-incanalando tutte le mie energie nel raggiungimento degli obiettivi. Credo fortemente nelle persone e nel loro potenziale, cercando sempre di far emergere il meglio in chi mi circonda. 
-Soprattutto, sono profondamente legato alla verità, alla trasparenza e all'integrità in ogni aspetto della vita, 
-considerando questi valori pilastri fondamentali sia delle relazioni personali che professionali.
-Appassionato di tecnologia e innovazione, con oltre 15 anni di esperienza nello sviluppo software e nella leadership di team. 
-Durante la mia carriera, ho gestito con successo progetti complessi e guidato team ad alte prestazioni, 
-concentrandomi sempre sulla consegna di soluzioni di qualità e sulla creazione di un ambiente collaborativo orientato alla crescità.
-Rimango operativo sul campo, spesso prototipando soluzioni, per poi di trasferire conoscenze e responsabilità al team.
+Sono una persona ottimista e amante della vita, che crede nell'equilibrio tra dedizione professionale e gioia di vivere. Amo le sfide mantenendo un approccio positivo e, quando necessario, so essere determinato e concentrato sugli obiettivi. Credo nelle persone e nel loro potenziale, cercando di far emergere il meglio da chi lavora con me. Verità, trasparenza e integrità sono per me riferimenti fondamentali nelle relazioni personali e professionali.
+
+Sono appassionato di tecnologia e innovazione e ho oltre 18 anni di esperienza nello sviluppo software e nella guida di team tecnici. Rimango operativo sul campo, analizzando codice e architetture, prototipando soluzioni e sviluppando automazioni, per poi trasferire conoscenze e responsabilità alle persone del team.
+
 ---
 
-## Esperienza (Biesse · 2007–oggi)
-- **Software Operations Manager** (2023–Pres.): SDLC/ALM, CI/CD, SCM, protezione SW, cloud infra, fornitori, coordinamento tecnico.  
-- **Process & Test Manager** (2016–2022): processi ALM, test automation, integrazioni cloud, tool infrastrutturali, team coordination.  
-- **Software Team Leader** (2012–2016): gestione tecnica CAD/CAM (vetro/pietra), post processor, QA, demo/fiere.  
-- **Software Developer** (2007–2012): integrazione ModuleWorks 5 assi, toolpath CAM, diagnostiche CAD/CAM, performance tuning.
+## Esperienza (Biesse · 2007-oggi)
+- **Software Quality Manager** (Ago 2023-Presente): evoluzione dei processi di sviluppo, test e delivery; governance Azure DevOps e SCM; programmi Git, DevOps e AI; crescita di team tecnici in Italia e India.  
+- **Software Operations Manager** (Gen-Lug 2023): SDLC/ALM, CI/CD, SCM, protezione software, infrastrutture cloud e relazioni tecniche.  
+- **Process & Test Manager** (2016-2022): processi ALM, test automation, integrazioni cloud, strumenti infrastrutturali e coordinamento tecnico.  
+- **Software Team Leader** (2012-2016): gestione tecnica CAD/CAM per vetro e pietra, post processor, validazione e QA.  
+- **Software Developer** (2007-2012): ModuleWorks 5 assi, toolpath CAM, diagnostica e ottimizzazione delle prestazioni.
 
 ---
 
 ## Competenze
 **Linguaggi:** C#, C++, C, Python, TypeScript, PowerShell, .NET, STL, Qt  
-**DevOps/Tooling:** Windows, Linux, Azure, Azure DevOps, Jenkins, Git/GitHub/SVN/TFVC, Docker, YAML, SQL, JSON, XML  
-**Focus:** CAD/CAM, Desktop/Services Windows, Remote Services, Troubleshooting, Process Automation, Web Apps, OpenGL  
-**Data/Analytics:** Elastic Stack, Power BI, Excel · 
-**IDE:** VS 2022, VS Code, Cursor AI  
-**AI & ML:** Ollama, OpenAI ChatGPT/API, Claude, LLaMA, Microsoft Phi
+**DevOps/Tooling:** Azure DevOps, Git/GitHub, TFVC, SVN, Jenkins, CI/CD, Windows, Linux, Docker, YAML, SQL, JSON, XML  
+**Quality & Processi:** SDLC, ALM, SCM, Azure DevOps Test Plans, Test Case, regressione, process automation  
+**Focus:** CAD/CAM, applicazioni e servizi Windows, servizi remoti, troubleshooting, installer, software protection  
+**Data/Analytics:** Elastic Stack, Power BI, Excel  
+**AI:** OpenAI Codex, ChatGPT/API, integrazione LLM, MCP, Ollama, prompt engineering
 
 ---
 
 ## Formazione
-Magistrale Informatica – Univ. Bologna, 110/110 e lode (2005–2007) – Tesi “Tassellazione adattiva per superfici di suddivisione in XCSubd”  
-Triennale Informatica Applicata – Univ. Urbino, 109/110 (2001–2004) · ITIS “E. Mattei” Urbino, 100/100 (1996–2001)
+Laurea Magistrale in Informatica - Università di Bologna, **110/110 con lode** (2005-2007) - Tesi: *Tassellazione adattiva per superfici di suddivisione in XCSubd*  
+Laurea Triennale in Informatica Applicata - Università di Urbino, **109/110** (2001-2004) · ITIS “E. Mattei” Urbino, **100/100** (1996-2001)
 
 ---
 
 ## Progetti Chiave (selezione)
-- **Kaos Cloud Connectivity** (2023–): TS/Node + React, WSS, Nginx, Elastic APM.
-- **Monitoring Platform** (2019–): agent C# plug‑in + Elastic, osservabilità 24/7 su 6+ prodotti.
-- **GenAI & LLM Suite** (2024–): integrazione GPT/LLM, RAG, CI/CD.
-- **License Protection Suite** (2012–): da HASP HW a licenza SW steganografica PNG, LKLib C#.
-- **Cloud Installer (VS-Installer-like)** (2019–): launcher unico, retry/checksum, setup time ↓.
-- **Test Automation & VM Farm** (2015–): framework C#/C++, coverage, orchestrazione VM.
-- **DevOps Integration Bridge (Salesforce–Teamcenter–ADO)** (2018–): sync PR realtime, +187 h/anno risparmiate.
-- **TimeBridge (ADO → Oracle OTL)** (2020–): export ore automatico, ≈4.000 h/anno risparmiate.
-- **Internal Package Manager (NuGet-like)** (2016–): 280+ moduli, dipendenze <2 s.
-- **Release Notes Portal (GitHub Pages)** (2022–): markdown → site nightly, search & feedback.
-- **SDLC Process Automation & WI Governance** (2018–): 100% adozione processo, audit-ready.
-- **Energy Monitoring System (OPC UA)** (2024–): KPI energetici storicizzati, base per analisi efficienza.
-- **Process-Rules Validator** (2016–): 30+ regole nightly su WI, correzioni proattive.
-
+- **B_ASG Development Process** (2025-): nuovo flusso Azure DevOps, automazioni Work Item e Test Case, adottato da circa 45 persone.
+- **Git Migration & Package Management** (2025-2026): coordinamento della migrazione di 150+ solution e branching ricorsivo delle dipendenze.
+- **Biesse AI - Server Platform** (2025-): chat AI, tool applicativi, Knowledge, persistenza, metering, benchmark e analisi prestazioni.
+- **Jenkins Decommissioning** (2025-2026): migrazione di sorgenti e pipeline PLC da Windows 7 ad Azure DevOps.
+- **Test & QA Process Evolution** (2025-): Test Plans, Test Case riutilizzabili e campagne di regressione.
+- **AI Adoption & Codex** (2025-): survey, raccolta feedback e introduzione di Codex nel team di sviluppo.
+- **Monitoring Platform** (2019-): agent C# a plug-in ed Elastic per telemetria e diagnostica di più prodotti.
+- **Test Automation & VM Farm** (2015-): framework C#/C++, code coverage e orchestrazione distribuita.
+- **Internal Package Manager** (2016-): gestione versionata di centinaia di componenti e dipendenze.
+- **Release Planning & Orchestration** (2017-): calendario, branch, Test Plans e release note automatizzate.
+- **License Protection Suite** (2012-): evoluzione da dongle hardware a licensing software.
+- **DevOps Integration Bridge** (2018-): integrazione Salesforce, Teamcenter e Azure DevOps.
 
 ---
 
 ## Lingue & Interessi
-Italiano (madrelingua) · Inglese (intermedio) · Famiglia, crescita personale & team, tecnologia, automazione, AI, running
+Italiano madrelingua · Inglese intermedio, utilizzato nel coordinamento di team internazionali · Famiglia, crescita personale e dei team, tecnologia, automazione, AI, running

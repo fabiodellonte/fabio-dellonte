@@ -18,7 +18,7 @@ const translations = {
 export const TopControls = () => {
   const { language, theme, setTheme } = useSettings();
   const t = translations[language];
-  const lastUpdate = "12/02/2026";
+  const lastUpdate = "06/08/2026";
 
   const normalizeMarkdownLine = (line: string) => {
     const trimmed = line.trim();
@@ -35,18 +35,22 @@ export const TopControls = () => {
   const handleDownloadCV = async () => {
     const sourceName =
       language === "en"
-        ? "Fabio_DellOnte_Resume_EN.md"
-        : "Fabio_DellOnte_CV_IT.md";
+        ? "Fabio_DellOnte_Resume_EN_Short.md"
+        : "Fabio_DellOnte_CV_IT_Short.md";
 
     const outputName =
       language === "en"
-        ? "Fabio_DellOnte_Resume_EN.pdf"
-        : "Fabio_DellOnte_CV_IT.pdf";
+        ? "Fabio_DellOnte_Resume_EN_Short.pdf"
+        : "Fabio_DellOnte_CV_IT_Short.pdf";
 
     const href = `/fabio-dellonte/resume/${sourceName}`;
     const response = await fetch(href);
-    const markdown = await response.text();
 
+    if (!response.ok) {
+      throw new Error(`Unable to load resume source: ${response.status}`);
+    }
+
+    const markdown = await response.text();
     const pdf = new jsPDF({ unit: "mm", format: "a4" });
     const pageWidth = pdf.internal.pageSize.getWidth();
     const pageHeight = pdf.internal.pageSize.getHeight();
@@ -82,7 +86,7 @@ export const TopControls = () => {
       .split(/\r?\n/)
       .map(normalizeMarkdownLine)
       .forEach((line) => {
-        const isSection = /^[A-Z\s]+$/.test(line) && line.length < 55;
+        const isSection = /^[A-ZÀ-ÖØ-Ý\s&]+$/.test(line) && line.length < 55;
         addLine(line, {
           bold: isSection,
           size: isSection ? 12 : 10,
