@@ -10,47 +10,46 @@ const translations = {
         company: "Biesse",
         period: "Aug 2023 - Present",
         responsibilities: [
-          "Quality strategy and governance across software product lines",
-          "Definition and monitoring of quality KPIs and release gates",
-          "Hands-on contribution to software development, SDLC and CI/CD improvements",
-          "Software configuration management, cloud infrastructure evolution, and software protection initiatives",
-          "Cross-team alignment with engineering, operations, suppliers, and customers"
-        ]
+          "Evolution of software development, testing, and delivery processes",
+          "Governance of Azure DevOps, repositories, pipelines, and software configuration management",
+          "Coordination of Git migration and DevOps modernization programs",
+          "Testing-process evolution, regression traceability, and Azure DevOps Test Plans adoption",
+          "Technical contribution to the Biesse AI server platform and introduction of AI-assisted development tools",
+          "Onboarding and development of technical resources in Italy and India",
+        ],
       },
       {
         title: "Software Operations Manager",
         company: "Biesse",
         period: "Jan 2023 - Jul 2023",
         responsibilities: [
-          "SDLC, Software Development Lifecycle Management (Agile DevOps, CI/CD)",
-          "SCM, software configuration management",
-          "Software protection development",
-          "Cloud Infrastructure development",
-          "Technical relationships with suppliers and customers"
-        ]
+          "SDLC and Application Lifecycle Management, CI/CD, and SCM",
+          "Software infrastructure, protection, and license-management initiatives",
+          "Cloud infrastructure and technical relationships with suppliers and corporate functions",
+        ],
       },
       {
         title: "Process and Test Manager",
         company: "Biesse",
         period: "Dec 2016 - Dec 2022",
         responsibilities: [
-          "Development of Application Lifecycle Management processes",
-          "Development of cloud integration for user data analysis",
-          "Development of software infrastructure tools",
-          "Management of technical relationships"
-        ]
+          "ALM-process and test-automation platform development",
+          "Cloud integration and product-usage data collection",
+          "Tooling for builds, distribution, repositories, and releases",
+          "Technical coordination and internal/external relationship management",
+        ],
       },
       {
         title: "Software Team Leader",
         company: "Biesse",
         period: "Mar 2012 - Nov 2016",
         responsibilities: [
-          "Cad/Cam software technical management",
-          "Post processor & vertical software development",
-          "Software validation and QA"
-        ]
-      }
-    ]
+          "Technical management of CAD/CAM software for glass and stone",
+          "Post-processor and vertical-machining software development",
+          "Software validation, QA, demonstrations, and technical presentations",
+        ],
+      },
+    ],
   },
   it: {
     title: "Esperienza",
@@ -60,48 +59,47 @@ const translations = {
         company: "Biesse",
         period: "Ago 2023 - Presente",
         responsibilities: [
-          "Strategia e governance della qualità sui prodotti software",
-          "Definizione e monitoraggio KPI di qualità e release gate",
-          "Contributo pratico allo sviluppo software, al miglioramento SDLC e CI/CD",
-          "Gestione configurazione software, evoluzione infrastruttura cloud e iniziative di protezione software",
-          "Allineamento cross-team con engineering, operations, fornitori e clienti"
-        ]
+          "Evoluzione dei processi di sviluppo, test e delivery dell'area software",
+          "Governance di Azure DevOps, repository, pipeline e Software Configuration Management",
+          "Coordinamento dei programmi di migrazione Git e modernizzazione DevOps",
+          "Evoluzione dei processi di test, tracciabilità delle regressioni e adozione di Azure DevOps Test Plans",
+          "Contributo tecnico alla piattaforma server Biesse AI e introduzione di strumenti AI-assisted",
+          "Inserimento e crescita di risorse tecniche in Italia e India",
+        ],
       },
       {
         title: "Software Operations Manager",
         company: "Biesse",
         period: "Gen 2023 - Lug 2023",
         responsibilities: [
-          "SDLC, Gestione del ciclo di vita dello sviluppo software (Agile DevOps, CI/CD)",
-          "SCM, gestione della configurazione software",
-          "Sviluppo protezione software",
-          "Sviluppo infrastruttura Cloud",
-          "Relazioni tecniche con fornitori e clienti"
-        ]
+          "SDLC e Application Lifecycle Management, CI/CD e SCM",
+          "Infrastruttura software, protezione e gestione delle licenze",
+          "Infrastrutture cloud e relazioni tecniche con fornitori e funzioni aziendali",
+        ],
       },
       {
         title: "Process and Test Manager",
         company: "Biesse",
         period: "Dic 2016 - Dic 2022",
         responsibilities: [
-          "Sviluppo dei processi di Application Lifecycle Management",
-          "Sviluppo dell'integrazione cloud per l'analisi dei dati utente",
-          "Sviluppo di strumenti per l'infrastruttura software",
-          "Gestione delle relazioni tecniche"
-        ]
+          "Sviluppo dei processi ALM e delle piattaforme di test automation",
+          "Integrazione cloud e raccolta dati sull'utilizzo dei prodotti",
+          "Strumenti per build, distribuzione, repository e release",
+          "Coordinamento tecnico e gestione delle relazioni interne ed esterne",
+        ],
       },
       {
         title: "Software Team Leader",
         company: "Biesse",
         period: "Mar 2012 - Nov 2016",
         responsibilities: [
-          "Gestione tecnica software Cad/Cam",
-          "Sviluppo post processor e software verticali",
-          "Validazione software e QA"
-        ]
-      }
-    ]
-  }
+          "Gestione tecnica del software CAD/CAM per vetro e pietra",
+          "Sviluppo di post processor e software per lavorazioni verticali",
+          "Validazione software, QA, dimostrazioni e presentazioni tecniche",
+        ],
+      },
+    ],
+  },
 };
 
 export const Experience = () => {
@@ -127,9 +125,7 @@ export const Experience = () => {
             <p className="text-sm text-muted-foreground mb-4">{exp.period}</p>
             <ul className="list-disc list-inside space-y-2">
               {exp.responsibilities.map((resp, idx) => (
-                <li key={idx} className="text-muted-foreground">
-                  {resp}
-                </li>
+                <li key={idx} className="text-muted-foreground">{resp}</li>
               ))}
             </ul>
           </motion.div>
