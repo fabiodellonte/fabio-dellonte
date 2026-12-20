@@ -5,6 +5,7 @@ Telefono: **+39 329 748 8632**
 Pesaro, Marche, Italia  
 LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
 GitHub: <https://github.com/fabiodellonte>
+Aggiornato al 20 dicembre 2026
 
 ---
 
@@ -53,11 +54,11 @@ Sono una persona curiosa, ottimista e concreta. Dal 2007 unisco esperienza tecni
 
 ## Competenze
 
-**Linguaggi:** C#, C++, C, Python, TypeScript, PowerShell, .NET, STL, Qt  
+**Linguaggi:** C#, C++, C, Python, TypeScript, JavaScript, PowerShell, .NET, Node.js, React, STL, Qt  
 **DevOps & Tooling:** Azure DevOps, Git, GitHub, TFVC, SVN, Jenkins, CI/CD, Windows, Linux, Docker, YAML, SQL, JSON, XML  
-**Quality & Processi:** SDLC, ALM, SCM, Azure DevOps Test Plans, Test Case, regressione, process automation  
+**Quality & Processi:** SDLC, ALM, SCM, test automation, unit test, code review, quality gate, code coverage, analisi statica, Test Plans e regressione  
 **AI:** Sviluppo agentico, AI Software Factory, AI Evals, integrazione LLM, MCP, Context & Harness Engineering, OpenAI Codex, OpenCode, Ollama, OpenRouter  
-**Dati e infrastrutture:** Elastic Stack, Power BI, SQL, REST API, cloud e servizi Windows/Linux  
+**Dati e infrastrutture:** Elastic Stack, Power BI, PostgreSQL, Redis, Nginx, SQL, REST API, cloud e servizi Windows/Linux  
 **Ambiti tecnici:** CAD/CAM, applicazioni desktop, servizi remoti, troubleshooting, installer e software protection
 
 ---
@@ -142,6 +143,18 @@ Tesi: *Tassellazione adattiva per superfici di suddivisione in XCSubd*
 
 **Stack:** C#/.NET · REST API · LLM Integration · Tool Calling · Knowledge/RAG · Persistence · Metering · Benchmarking · Codex
 
+### AI Software Factory & AI Evaluations · 2026 - Presente
+
+**Contesto:** Sperimentazione e introduzione di metodologie di ingegneria del software assistite da agenti AI, con attenzione al controllo della qualità.
+
+**Contributi:**
+- Orchestrazione di attività con ruoli Architect, Executor e Reviewer.
+- Definizione del contesto operativo attraverso documentazione strutturata, conoscenza condivisa, skill e criteri di accettazione.
+- Sviluppo e utilizzo di sistemi di valutazione, benchmark e analisi delle regressioni per applicazioni AI.
+- Confronto tra modelli, affidabilità, prestazioni e costi.
+
+**Stack e metodologie:** OpenAI Codex · OpenCode · LLM Integration · MCP · AI Evals · Context & Harness Engineering
+
 ### AI Adoption & Codex Enablement · 2025 - Presente
 **Contesto:** Valutare l'introduzione dell'AI nello sviluppo partendo dai bisogni e dai dubbi dell'area tecnica.
 
@@ -200,7 +213,7 @@ Tesi: *Tassellazione adattiva per superfici di suddivisione in XCSubd*
 
 ## Piattaforme storiche selezionate
 
-- **Monitoring Platform** (2019-Presente): agent C# modulare ed Elastic Stack per telemetria e diagnostica.
+- **Monitoring Platform** (2019-Presente): agent C# modulare, Elastic Stack, telemetria, diagnostica e gestione del ciclo di vita delle applicazioni.
 - **Test Automation Platform & VM Farm** (2015-Presente): integration test, UI automation, code coverage ed esecuzione distribuita.
 - **Internal Package Manager** (2016-Presente): componenti versionati, dipendenze, branching e packaging automatico.
 - **Release Planning & Orchestration** (2017-Presente): calendari, branch, Test Plans e release note automatiche.

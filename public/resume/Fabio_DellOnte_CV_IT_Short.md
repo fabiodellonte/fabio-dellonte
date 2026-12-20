@@ -5,6 +5,7 @@ Telefono: **+39 329 748 8632**
 Pesaro, Marche, Italia  
 LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
 GitHub: <https://github.com/fabiodellonte>
+Aggiornato al 20 dicembre 2026
 
 ---
 
@@ -24,9 +25,9 @@ Sono una persona curiosa, ottimista e concreta. Dal 2007 unisco esperienza tecni
 ---
 
 ## Competenze
-**Linguaggi:** C#, C++, C, Python, TypeScript, PowerShell, .NET, STL, Qt  
+**Linguaggi:** C#, C++, C, Python, TypeScript, JavaScript, PowerShell, .NET, Node.js, React, STL, Qt  
 **DevOps/Tooling:** Azure DevOps, Git/GitHub, TFVC, SVN, Jenkins, CI/CD, Windows, Linux, Docker, YAML, SQL, JSON, XML  
-**Quality & Processi:** SDLC, ALM, SCM, Azure DevOps Test Plans, Test Case, regressione, process automation  
+**Quality & Processi:** SDLC, ALM, SCM, test automation, unit test, code review, quality gate, code coverage, analisi statica, Test Plans e regressione  
 **Focus:** CAD/CAM, applicazioni e servizi Windows, servizi remoti, troubleshooting, installer, software protection  
 **Data/Analytics:** Elastic Stack, Power BI, Excel, PostgreSQL, Redis, Nginx  
 **AI:** Sviluppo agentico, AI Evals, integrazione LLM, MCP, Context & Harness Engineering, OpenAI Codex, OpenCode, Ollama, OpenRouter
@@ -40,14 +41,14 @@ Laurea Triennale in Informatica Applicata - Università di Urbino, **109/110** (
 ---
 
 ## Progetti Chiave (selezione)
-- **AI Software Factory & AI Evaluations** (2026): sviluppo agentico, orchestrazione di ruoli, benchmark, valutazioni e qualità delle applicazioni AI.
+- **AI Software Factory & AI Evaluations** (2026): sviluppo agentico (Architect, Executor, Reviewer), documentazione e skill condivise, benchmark, regressione e qualità delle applicazioni AI.
 - **B_ASG Development Process** (2025-): nuovo flusso Azure DevOps, automazioni Work Item e Test Case, adottato da circa 45 persone.
 - **Git Migration & Package Management** (2025-2026): coordinamento della migrazione di 150+ solution e branching ricorsivo delle dipendenze.
 - **Biesse AI - Server Platform** (2025-): chat AI, tool applicativi, Knowledge, persistenza, metering, benchmark e analisi prestazioni.
 - **Jenkins Decommissioning** (2025-2026): migrazione di sorgenti e pipeline PLC da Windows 7 ad Azure DevOps.
 - **Test & QA Process Evolution** (2025-): Test Plans, Test Case riutilizzabili e campagne di regressione.
 - **AI Adoption & Codex** (2025-): survey, raccolta feedback e introduzione di Codex nel team di sviluppo.
-- **Monitoring Platform** (2019-): agent C# a plug-in ed Elastic per telemetria e diagnostica di più prodotti.
+- **Monitoring Platform** (2019-): architetture distribuite, agent C# a plug-in, telemetria, diagnostica e gestione del ciclo di vita delle applicazioni.
 - **Test Automation & VM Farm** (2015-): framework C#/C++, code coverage e orchestrazione distribuita.
 - **Internal Package Manager** (2016-): gestione versionata di centinaia di componenti e dipendenze.
 - **Release Planning & Orchestration** (2017-): calendario, branch, Test Plans e release note automatizzate.

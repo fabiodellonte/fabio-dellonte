@@ -1,0 +1,18 @@
+{
+  "itFull": {
+    "file": "Fabio_DellOnte_CV_IT.pdf",
+    "sha256": "775776fc7b897b5b60b43a6fbbef3a226ed180e2eeaedc81afad321e066600a8"
+  },
+  "itShort": {
+    "file": "Fabio_DellOnte_CV_IT_Short.pdf",
+    "sha256": "698b111f601ca8afdfc3208fd3247d1d04f6dddd174710dff59e1f2f7881e186"
+  },
+  "enFull": {
+    "file": "Fabio_DellOnte_Resume_EN.pdf",
+    "sha256": "c51374ebda41a993e934cfbdd98e8d7e1929fa7ac4999fe3b405b3b3370377af"
+  },
+  "enShort": {
+    "file": "Fabio_DellOnte_Resume_EN_Short.pdf",
+    "sha256": "64f97b19a2c3ad64a318874400544815a40677ed10f4015dceb9175e69a9e282"
+  }
+}
