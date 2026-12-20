@@ -1,25 +1,26 @@
 import { cn } from "@/lib/utils";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion, type HTMLMotionProps } from "framer-motion";
 
-interface SectionProps extends React.HTMLAttributes<HTMLDivElement> {
+interface SectionProps extends HTMLMotionProps<"section"> {
   children: React.ReactNode;
   className?: string;
 }
 
 export const Section = ({ children, className, ...props }: SectionProps) => {
+  const reducedMotion = useReducedMotion();
   return (
     <motion.section
-      initial={{ opacity: 0, y: 14 }}
+      initial={reducedMotion ? false : { opacity: 0, y: 8 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.55, ease: "easeOut" }}
-      viewport={{ once: true, margin: "-80px" }}
+      viewport={{ once: true, margin: "0px" }}
       className={cn(
-        "min-h-screen w-full flex flex-col items-center justify-center p-8",
+        "site-section w-full flex flex-col items-center px-5 sm:px-8 py-12 md:py-16",
         className
       )}
       {...props}
     >
-      <div className="max-w-4xl w-full section-surface">{children}</div>
+      <div className="max-w-5xl w-full section-surface">{children}</div>
     </motion.section>
   );
 };

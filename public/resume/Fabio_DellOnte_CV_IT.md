@@ -3,7 +3,6 @@
 Email: **fabiodellonte@gmail.com**  
 Telefono: **+39 329 748 8632**  
 Pesaro, Marche, Italia  
-03/02/1982  
 LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
 GitHub: <https://github.com/fabiodellonte>
 
@@ -11,25 +10,24 @@ GitHub: <https://github.com/fabiodellonte>
 
 ## Chi Sono
 
-Sono una persona ottimista e concreta, convinta che la qualità dipenda anche dalle persone, dalla fiducia e dalla responsabilità. Verità, trasparenza e integrità sono centrali nel mio modo di lavorare.
-
-Ho oltre 18 anni di esperienza nello sviluppo software, nei processi SDLC, nella qualità e nella gestione di piattaforme DevOps. Rimango operativo: analizzo architetture e codice, prototipo soluzioni, sviluppo automazioni e accompagno i team nell'adozione di nuovi strumenti e processi.
+Sono una persona curiosa, ottimista e concreta. Dal 2007 unisco esperienza tecnica e manageriale nell'ingegneria del software, nella qualità, nell'automazione e nell'innovazione. Rimango operativo attraverso la revisione di codice e architetture, la prototipazione e l'evoluzione dei processi. Attribuisco grande valore alla fiducia, alla trasparenza, alla responsabilità e alla crescita delle persone.
 
 ---
 
 ## Esperienza
 
 ### Software Quality Manager · **Biesse**
-*Ago 2023 - Presente*
+*Ago 2024 - Presente*
 - Evoluzione dei processi di sviluppo, test e delivery dell'area software.
 - Governance di Azure DevOps, repository, pipeline e Software Configuration Management.
 - Coordinamento dei programmi di migrazione Git e modernizzazione DevOps.
 - Evoluzione dei processi di test, tracciabilità delle regressioni e adozione di Azure DevOps Test Plans.
-- Contributo tecnico alla piattaforma server Biesse AI e introduzione di strumenti AI-assisted.
+- Contributo tecnico a piattaforme AI, integrazione LLM e sistemi di valutazione automatizzata.
+- Sperimentazione e introduzione di metodologie di sviluppo agentico, AI Software Factory e Context & Harness Engineering.
 - Inserimento e crescita di risorse tecniche in Italia e India.
 
 ### Software Operations Manager · **Biesse**
-*Gen 2023 - Lug 2023*
+*Gen 2023 - Lug 2024*
 - SDLC e Application Lifecycle Management, CI/CD e SCM.
 - Infrastruttura software, protezione, licenze e iniziative cloud.
 - Relazioni tecniche con fornitori e funzioni aziendali.
@@ -58,7 +56,7 @@ Ho oltre 18 anni di esperienza nello sviluppo software, nei processi SDLC, nella
 **Linguaggi:** C#, C++, C, Python, TypeScript, PowerShell, .NET, STL, Qt  
 **DevOps & Tooling:** Azure DevOps, Git, GitHub, TFVC, SVN, Jenkins, CI/CD, Windows, Linux, Docker, YAML, SQL, JSON, XML  
 **Quality & Processi:** SDLC, ALM, SCM, Azure DevOps Test Plans, Test Case, regressione, process automation  
-**AI:** OpenAI Codex, ChatGPT/API, integrazione LLM, MCP, Ollama, prompt engineering, AI-assisted development  
+**AI:** Sviluppo agentico, AI Software Factory, AI Evals, integrazione LLM, MCP, Context & Harness Engineering, OpenAI Codex, OpenCode, Ollama, OpenRouter  
 **Dati e infrastrutture:** Elastic Stack, Power BI, SQL, REST API, cloud e servizi Windows/Linux  
 **Ambiti tecnici:** CAD/CAM, applicazioni desktop, servizi remoti, troubleshooting, installer e software protection
 

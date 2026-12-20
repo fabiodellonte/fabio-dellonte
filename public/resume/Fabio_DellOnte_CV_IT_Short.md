@@ -3,21 +3,19 @@
 Email: **fabiodellonte@gmail.com**  
 Telefono: **+39 329 748 8632**  
 Pesaro, Marche, Italia  
-03/02/1982  
 LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
 GitHub: <https://github.com/fabiodellonte>
 
 ---
 
 ## Chi Sono
-Sono una persona ottimista e amante della vita, che crede nell'equilibrio tra dedizione professionale e gioia di vivere. Amo le sfide mantenendo un approccio positivo e, quando necessario, so essere determinato e concentrato sugli obiettivi. Credo nelle persone e nel loro potenziale, cercando di far emergere il meglio da chi lavora con me. Verità, trasparenza e integrità sono per me riferimenti fondamentali nelle relazioni personali e professionali.
 
-Sono appassionato di tecnologia e innovazione e ho oltre 18 anni di esperienza nello sviluppo software e nella guida di team tecnici. Rimango operativo sul campo, analizzando codice e architetture, prototipando soluzioni e sviluppando automazioni, per poi trasferire conoscenze e responsabilità alle persone del team.
+Sono una persona curiosa, ottimista e concreta. Dal 2007 unisco esperienza tecnica e manageriale nell'ingegneria del software, nella qualità, nell'automazione e nell'innovazione. Rimango operativo attraverso la revisione di codice e architetture, la prototipazione e l'evoluzione dei processi. Attribuisco grande valore alla fiducia, alla trasparenza, alla responsabilità e alla crescita delle persone.
 
 ---
 
 ## Esperienza (Biesse · 2007-oggi)
-- **Software Quality Manager** (Ago 2024-Presente): innovazione dei processi e degli strumenti per sviluppo, test e delivery; adozione di soluzioni AI; contributo operativo su codice, architetture, prototipi e automazioni; governance Azure DevOps e SCM.  
+- **Software Quality Manager** (Ago 2024-Presente): innovazione dei processi e degli strumenti per sviluppo, test e delivery; adozione di metodologie di sviluppo agentico, AI Software Factory e valutazione dei sistemi AI; contributo operativo su codice, architetture, prototipi e automazioni; governance Azure DevOps e SCM.  
 - **Software Operations Manager** (Gen 2023-Lug 2024): SDLC/ALM, CI/CD, SCM, protezione software, infrastrutture cloud e relazioni tecniche.  
 - **Process & Test Manager** (2016-2022): processi ALM, test automation, integrazioni cloud, strumenti infrastrutturali e coordinamento tecnico.  
 - **Software Team Leader** (2012-2016): gestione tecnica CAD/CAM per vetro e pietra, post processor, validazione e QA.  
@@ -30,8 +28,8 @@ Sono appassionato di tecnologia e innovazione e ho oltre 18 anni di esperienza n
 **DevOps/Tooling:** Azure DevOps, Git/GitHub, TFVC, SVN, Jenkins, CI/CD, Windows, Linux, Docker, YAML, SQL, JSON, XML  
 **Quality & Processi:** SDLC, ALM, SCM, Azure DevOps Test Plans, Test Case, regressione, process automation  
 **Focus:** CAD/CAM, applicazioni e servizi Windows, servizi remoti, troubleshooting, installer, software protection  
-**Data/Analytics:** Elastic Stack, Power BI, Excel  
-**AI:** OpenAI Codex, ChatGPT/API, integrazione LLM, MCP, Ollama, prompt engineering
+**Data/Analytics:** Elastic Stack, Power BI, Excel, PostgreSQL, Redis, Nginx  
+**AI:** Sviluppo agentico, AI Evals, integrazione LLM, MCP, Context & Harness Engineering, OpenAI Codex, OpenCode, Ollama, OpenRouter
 
 ---
 
@@ -42,6 +40,7 @@ Laurea Triennale in Informatica Applicata - Università di Urbino, **109/110** (
 ---
 
 ## Progetti Chiave (selezione)
+- **AI Software Factory & AI Evaluations** (2026): sviluppo agentico, orchestrazione di ruoli, benchmark, valutazioni e qualità delle applicazioni AI.
 - **B_ASG Development Process** (2025-): nuovo flusso Azure DevOps, automazioni Work Item e Test Case, adottato da circa 45 persone.
 - **Git Migration & Package Management** (2025-2026): coordinamento della migrazione di 150+ solution e branching ricorsivo delle dipendenze.
 - **Biesse AI - Server Platform** (2025-): chat AI, tool applicativi, Knowledge, persistenza, metering, benchmark e analisi prestazioni.

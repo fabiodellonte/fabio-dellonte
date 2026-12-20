@@ -388,3 +388,37 @@
 .avatar-glow {
   animation: glow-pulse 10s ease-in-out infinite;
 }
+
+/* A restrained editorial refinement of the existing visual system. */
+:root {
+  --display-size: clamp(2.4rem, 5vw, 3.75rem);
+  --section-title-size: clamp(1.75rem, 2.8vw, 2.2rem);
+}
+body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.site-section { scroll-margin-top: 4.5rem; }
+.site-section + .site-section .section-surface { border-top: 1px solid hsl(var(--border)); padding-top: 3rem; }
+.site-section { padding-top: 2rem; padding-bottom: 2rem; }
+.hero-section { padding-top: 3rem; padding-bottom: 5rem; }
+.section-surface::before { display: none; }
+.reading-column { max-width: 49rem; }
+.ambient-bg { animation: none; opacity: .46; filter: none; }
+.ambient-bg::after { display: none; }
+.avatar-frame::before { animation: none; background: hsl(var(--primary) / .16); filter: blur(7px); }
+.avatar-glow { animation: none; box-shadow: 0 12px 32px rgb(15 23 42 / .13); }
+.glass-topbar { box-shadow: none; border-color: hsl(var(--border)); }
+.glass-topbar::after { display: none; }
+.editorial-card { border: 1px solid hsl(var(--border)); border-radius: 1rem; padding: 1.4rem; background: hsl(var(--card) / .88); box-shadow: 0 2px 8px rgb(15 23 42 / .035); }
+.editorial-icon { width: 1.45rem; height: 1.45rem; color: hsl(215 50% 43%); }
+.dark .editorial-icon { color: hsl(211 66% 75%); }
+.editorial-quote { border-left: 3px solid hsl(215 50% 43%); padding: 1rem 1.4rem; font-size: 1.16rem; line-height: 1.65; font-weight: 500; background: hsl(var(--muted) / .55); border-radius: 0 .75rem .75rem 0; }
+.skill-chip { padding: .3rem .65rem; background: hsl(var(--muted) / .6); box-shadow: none; border: 1px solid hsl(var(--border)); font-size: .82rem; }
+.skill-chip:hover { transform: none; box-shadow: none; }
+.icon-pill { box-shadow: none; }
+.icon-pill:hover { transform: translateY(-1px); box-shadow: 0 3px 8px rgb(15 23 42 / .10); }
+.reflection summary::-webkit-details-marker { display: none; }
+.reflection[open] summary > svg { transform: rotate(90deg); }
+:focus-visible { outline: 2px solid hsl(215 65% 48%); outline-offset: 3px; }
+@media (min-width: 768px) {
+  .site-section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  .hero-section { padding-top: 3rem; padding-bottom: 5rem; }
+}

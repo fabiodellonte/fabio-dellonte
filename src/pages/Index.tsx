@@ -7,54 +7,26 @@ import { Section } from "../components/Section";
 import { BurgerMenu } from "../components/BurgerMenu";
 import { TopControls } from "../components/TopControls";
 import { Portfolio } from "../components/Portfolio";
+import { AIFocus, ProfessionalProjects, Reflections, BeyondWork } from "../components/Editorial";
 
-const Index = () => {
-  return (
-    <div className="min-h-screen relative overflow-x-hidden">
-      <div className="ambient-bg" aria-hidden="true" />
-      <BurgerMenu />
-      <TopControls />
-
-      <div className="relative z-10">
-        <Section className="py-8">
-          <Hero />
-        </Section>
-
-        <Section className="py-4" id="about">
-          <About />
-        </Section>
-
-        <Section className="py-4" id="skills">
-          <Skills />
-        </Section>
-
-        <Section className="py-4" id="experience">
-          <Experience />
-        </Section>
-
-        <Section className="py-4" id="education">
-          <Education />
-        </Section>
-      </div>
-
-      <div id="cv-content" className="hidden">
-        <div className="p-8">
-          <h1 className="text-4xl font-bold mb-4 text-center">
-            Fabio Dell'Onte
-          </h1>
-          <About />
-          <Skills />
-          <Experience />
-          <Education />
-          <Portfolio />
-        </div>
-      </div>
-
-      <div className="relative z-10">
-        <Portfolio />
-      </div>
-    </div>
-  );
-};
-
+const Index = () => (
+  <div className="min-h-screen relative overflow-x-clip">
+    <div className="ambient-bg" aria-hidden="true"/>
+    <BurgerMenu/>
+    <TopControls/>
+    <main className="relative z-10">
+      <Section className="hero-section"><Hero/></Section>
+      <Section id="about"><About/></Section>
+      <Section id="ai"><AIFocus/></Section>
+      <Section id="skills"><Skills/></Section>
+      <Section id="experience"><Experience/></Section>
+      <Section id="projects"><ProfessionalProjects/></Section>
+      <Section id="portfolio"><Portfolio/></Section>
+      <Section id="reflections"><Reflections/></Section>
+      <Section id="education"><Education/></Section>
+      <Section id="personal"><BeyondWork/></Section>
+    </main>
+    <footer className="relative z-10 border-t py-8 text-center text-sm text-muted-foreground">Fabio Dell'Onte · 2026</footer>
+  </div>
+);
 export default Index;

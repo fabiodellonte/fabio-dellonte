@@ -3,21 +3,19 @@
 Email: **fabiodellonte@gmail.com**  
 Phone: **+39 329 748 8632**  
 Pesaro, Marche, Italy  
-03/02/1982  
 LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
 GitHub: <https://github.com/fabiodellonte>
 
 ---
 
 ## About Me
-I am an optimistic, life-loving person who believes in balancing professional dedication with the joy of living. I welcome challenges with a positive attitude and, when needed, I can be highly focused and determined. I believe in people and their potential, and I try to bring out the best in those who work with me. Truth, transparency, and integrity are fundamental references in both my personal and professional relationships.
 
-I am passionate about technology and innovation and have more than 18 years of experience in software development and technical team leadership. I remain hands-on, reviewing code and architectures, prototyping solutions, and developing automation before transferring knowledge and responsibility to the team.
+I am a curious, optimistic and practical person. Since 2007, I have combined technical and managerial experience in software engineering, quality, automation and innovation. I remain hands-on through code and architecture reviews, prototyping and process improvement. I value trust, transparency, responsibility and people's growth.
 
 ---
 
 ## Experience (Biesse · 2007-Present)
-- **Software Quality Manager** (Aug 2024-Present): innovation of development, testing, and delivery processes and tools; adoption of AI solutions; hands-on contribution to code, architectures, prototypes, and automation; Azure DevOps and SCM governance.  
+- **Software Quality Manager** (Aug 2024-Present): innovation of development, testing, and delivery processes and tools; adoption of agentic development methods, AI Software Factory and AI evaluation; hands-on contribution to code, architectures, prototypes, and automation; Azure DevOps and SCM governance.  
 - **Software Operations Manager** (Jan 2023-Jul 2024): SDLC/ALM, CI/CD, SCM, software protection, cloud infrastructure, and technical relationships.  
 - **Process & Test Manager** (2016-2022): ALM processes, test automation, cloud integrations, infrastructure tooling, and technical coordination.  
 - **Software Team Leader** (2012-2016): technical management of CAD/CAM products for glass and stone, post processors, validation, and QA.  
@@ -30,8 +28,8 @@ I am passionate about technology and innovation and have more than 18 years of e
 **DevOps/Tooling:** Azure DevOps, Git/GitHub, TFVC, SVN, Jenkins, CI/CD, Windows, Linux, Docker, YAML, SQL, JSON, XML  
 **Quality & Processes:** SDLC, ALM, SCM, Azure DevOps Test Plans, test cases, regression testing, process automation  
 **Focus:** CAD/CAM, Windows applications and services, remote services, troubleshooting, installers, software protection  
-**Data/Analytics:** Elastic Stack, Power BI, Excel  
-**AI:** OpenAI Codex, ChatGPT/API, LLM integration, MCP, Ollama, prompt engineering
+**Data/Analytics:** Elastic Stack, Power BI, Excel, PostgreSQL, Redis, Nginx  
+**AI:** Agentic development, AI Evals, LLM integration, MCP, Context & Harness Engineering, OpenAI Codex, OpenCode, Ollama, OpenRouter
 
 ---
 
@@ -42,6 +40,7 @@ BSc in Applied Computer Science - University of Urbino, **109/110** (2001-2004) 
 ---
 
 ## Selected Key Projects
+- **AI Software Factory & AI Evaluations** (2026): agentic development, role orchestration, benchmarks, evaluations and quality of AI applications.
 - **B_ASG Development Process** (2025-): new Azure DevOps workflow, Work Item and Test Case automation, used by about 45 people.
 - **Git Migration & Package Management** (2025-2026): coordination of 150+ solution migrations and recursive dependency branching.
 - **Biesse AI - Server Platform** (2025-): AI chat, application tools, Knowledge, persistence, metering, benchmarks, and performance analysis.

@@ -3,7 +3,6 @@
 Email: **fabiodellonte@gmail.com**  
 Phone: **+39 329 748 8632**  
 Pesaro, Marche, Italy  
-03/02/1982  
 LinkedIn: <https://www.linkedin.com/in/fabiodellonte/>  
 GitHub: <https://github.com/fabiodellonte>
 
@@ -11,25 +10,24 @@ GitHub: <https://github.com/fabiodellonte>
 
 ## About Me
 
-I am an optimistic and pragmatic person who believes that quality also depends on people, trust, and responsibility. Truth, transparency, and integrity are central to how I work.
-
-I have more than 18 years of experience in software development, SDLC processes, quality, and DevOps platform management. I remain hands-on: I review architectures and code, prototype solutions, develop automation, and help teams adopt new tools and processes.
+I am a curious, optimistic and practical person. Since 2007, I have combined technical and managerial experience in software engineering, quality, automation and innovation. I remain hands-on through code and architecture reviews, prototyping and process improvement. I value trust, transparency, responsibility and people's growth.
 
 ---
 
 ## Experience
 
 ### Software Quality Manager · **Biesse**
-*Aug 2023 - Present*
+*Aug 2024 - Present*
 - Evolution of software development, testing, and delivery processes.
 - Governance of Azure DevOps, repositories, pipelines, and Software Configuration Management.
 - Coordination of Git migration and DevOps modernization programs.
 - Evolution of manual testing, regression traceability, and Azure DevOps Test Plans adoption.
-- Technical contribution to the Biesse AI server platform and introduction of AI-assisted development tools.
+- Technical contribution to AI platforms, LLM integration and automated evaluation systems.
+- Exploration and adoption of agentic development methods, AI Software Factory and Context & Harness Engineering.
 - Onboarding and development of technical resources in Italy and India.
 
 ### Software Operations Manager · **Biesse**
-*Jan 2023 - Jul 2023*
+*Jan 2023 - Jul 2024*
 - SDLC and Application Lifecycle Management, CI/CD, and SCM.
 - Software infrastructure, protection, licensing, and cloud initiatives.
 - Technical relationships with suppliers and corporate functions.
@@ -58,7 +56,7 @@ I have more than 18 years of experience in software development, SDLC processes,
 **Languages:** C#, C++, C, Python, TypeScript, PowerShell, .NET, STL, Qt  
 **DevOps & Tooling:** Azure DevOps, Git, GitHub, TFVC, SVN, Jenkins, CI/CD, Windows, Linux, Docker, YAML, SQL, JSON, XML  
 **Quality & Processes:** SDLC, ALM, SCM, Azure DevOps Test Plans, test cases, regression testing, process automation  
-**AI:** OpenAI Codex, ChatGPT/API, LLM integration, MCP, Ollama, prompt engineering, AI-assisted development  
+**AI:** Agentic development, AI Software Factory, AI Evals, LLM integration, MCP, Context & Harness Engineering, OpenAI Codex, OpenCode, Ollama, OpenRouter  
 **Data & Infrastructure:** Elastic Stack, Power BI, SQL, REST APIs, cloud and Windows/Linux services  
 **Technical Domains:** CAD/CAM, desktop applications, remote services, troubleshooting, installers, and software protection
 

@@ -15,7 +15,10 @@ const SettingsContext = createContext<SettingsContextType | undefined>(
 );
 
 export function SettingsProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguage] = useState<Language>("en");
+  const [language, setLanguage] = useState<Language>(() => {
+    const stored = localStorage.getItem("language");
+    return stored === "it" || stored === "en" ? stored : navigator.language.startsWith("it") ? "it" : "en";
+  });
   const [theme, setTheme] = useState<Theme>(() => {
     if (typeof window !== "undefined") {
       const storedTheme = localStorage.getItem("theme") as Theme;
@@ -37,9 +40,9 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
   }, [theme]);
 
   useEffect(() => {
-    const root = window.document.documentElement;
-    root.classList.add(theme);
-  }, []);
+    document.documentElement.lang = language;
+    localStorage.setItem("language", language);
+  }, [language]);
 
   return (
     <SettingsContext.Provider

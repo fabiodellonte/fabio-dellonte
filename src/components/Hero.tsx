@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import { Phone, Mail, Home, Github, Linkedin, Twitter, Facebook, Instagram } from "lucide-react";
 import { useSettings } from "@/contexts/SettingsContext";
@@ -7,13 +7,13 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/comp
 
 const translations = {
   en: {
-    description: "Software Quality Manager with more than 18 years of experience in software development, DevOps, testing, and technical leadership.",
-    roles: ["Software Quality Manager", 3000, "DevOps & SCM Lead", 3000, "AI Platform Contributor", 3000, "Software Architect", 3000, "Team Leader", 3000],
+    description: "I work in software engineering, quality, automation and technological innovation. Since 2007, I have combined technical and managerial experience with a search for better ways to design, build and deliver software, with a particular interest in AI and the evolution of development processes.",
+    roles: ["Software Quality Manager", 3000, "AI Software Engineering", 3000, "DevOps & ALM", 3000, "Software Architecture", 3000, "Technical Leadership", 3000, "Software Process Innovation", 3000],
     location: "Pesaro, Marche, Italy",
   },
   it: {
-    description: "Software Quality Manager con oltre 18 anni di esperienza nello sviluppo software, DevOps, testing e leadership tecnica.",
-    roles: ["Software Quality Manager", 3000, "DevOps & SCM Lead", 3000, "AI Platform Contributor", 3000, "Software Architect", 3000, "Team Leader", 3000],
+    description: "Mi occupo di ingegneria del software, qualità, automazione e innovazione tecnologica. Dal 2007 unisco esperienza tecnica e manageriale alla ricerca di nuovi modi per progettare, sviluppare e distribuire software, con particolare interesse per l'intelligenza artificiale e l'evoluzione dei processi di sviluppo.",
+    roles: ["Software Quality Manager", 3000, "AI Software Engineering", 3000, "DevOps & ALM", 3000, "Software Architecture", 3000, "Technical Leadership", 3000, "Software Process Innovation", 3000],
     location: "Pesaro, Marche, Italia",
   },
 };
@@ -21,20 +21,21 @@ const translations = {
 export const Hero = () => {
   const { language } = useSettings();
   const t = translations[language];
+  const reducedMotion = useReducedMotion();
   return (
     <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="flex flex-col items-center gap-6 relative pt-12 md:pt-10">
       <div className="avatar-frame">
-        <Avatar className="w-56 h-56 md:w-64 md:h-64 border-[4px] border-primary avatar-glow">
+        <Avatar className="w-44 h-44 md:w-52 md:h-52 border-[3px] border-background avatar-glow">
           <AvatarImage src="/fabio-dellonte/lovable-uploads/ef193632-5cc4-4552-965d-e1dd36c1d830.png" alt="Fabio Dell'Onte" />
           <AvatarFallback>FD</AvatarFallback>
         </Avatar>
       </div>
       <div className="text-center">
         <h1 className="display-name font-bold mb-2">Fabio Dell'Onte</h1>
-        <h2 className="text-xl md:text-2xl text-blue-500/90 dark:text-blue-400/90 mb-4">
-          <TypeAnimation sequence={t.roles} wrapper="span" speed={50} repeat={Infinity} className="font-semibold" />
+        <h2 className="text-xl md:text-2xl text-blue-700 dark:text-blue-300 mb-4 min-h-[3.5rem] md:min-h-[2.25rem] flex items-center justify-center">
+          {reducedMotion ? "Software Quality Manager" : <TypeAnimation sequence={t.roles} wrapper="span" speed={50} repeat={Infinity} className="font-semibold" />}
         </h2>
-        <p className="text-lg text-muted-foreground max-w-2xl">{t.description}</p>
+        <p className="copy-refined max-w-2xl">{t.description}</p>
       </div>
       <TooltipProvider delayDuration={120}>
         <div className="flex flex-wrap justify-center gap-3 mt-4">

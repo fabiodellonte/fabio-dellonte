@@ -72,15 +72,16 @@ export const Education = () => {
             <h3 className="text-xl font-semibold">{edu.school}</h3>
             <p className="text-muted-foreground">{edu.degree}</p>
             <p className="text-sm text-muted-foreground">{edu.period}</p>
-            <p className="text-sm font-medium">Grade: {edu.grade}</p>
+            <p className="text-sm font-medium">{language === "it" ? "Voto" : "Grade"}: {edu.grade}</p>
             {edu.thesis && (
               <p className="text-sm text-muted-foreground">
-                Thesis: {edu.thesis}
+                {language === "it" ? "Tesi" : "Thesis"}: {edu.thesis}
               </p>
             )}
           </motion.div>
         ))}
       </div>
+      <p className="copy-refined">{language === "it" ? "Considero la formazione un percorso permanente. La curiosità, la sperimentazione e la disponibilità a rimettere in discussione ciò che si conosce sono parte integrante della mia crescita professionale." : "I consider learning a lifelong journey. Curiosity, experimentation and a willingness to question what I know are integral to my professional growth."}</p>
     </div>
   );
 };

@@ -3,15 +3,15 @@ import { useSettings } from "@/contexts/SettingsContext";
 
 const translations = {
   en: {
-    title: "Experience",
+    title: "Professional experience",
     experiences: [
       {
         title: "Software Quality Manager",
         company: "Biesse",
         period: "Aug 2024 - Present",
         responsibilities: [
-          "Innovation of processes and tools supporting software development, testing, and delivery",
-          "Evaluation and adoption of AI solutions to improve effectiveness, quality, and automation of technical activities",
+          "Innovation in software engineering processes, quality, automation and delivery",
+          "Introduction and evaluation of AI-assisted and agentic software development methods",
           "Hands-on technical contribution through architecture and code review, prototyping, automation development, and LLM integration",
           "Governance of Azure DevOps, repositories, pipelines, and Software Configuration Management",
           "Coordination across development, testing, DevOps, Automation, and Service teams",
@@ -49,18 +49,19 @@ const translations = {
           "Software validation, QA, demonstrations, and technical presentations",
         ],
       },
+      { title: "Software Developer", company: "Biesse", period: "2007 - Feb 2012", responsibilities: ["C++ development for industrial CAD/CAM, five-axis machining technology integration, CAM toolpaths, geometric algorithms and performance optimization"] },
     ],
   },
   it: {
-    title: "Esperienza",
+    title: "Esperienza professionale",
     experiences: [
       {
         title: "Software Quality Manager",
         company: "Biesse",
         period: "Ago 2024 - Presente",
         responsibilities: [
-          "Innovazione dei processi e degli strumenti a supporto dello sviluppo, del test e della delivery software",
-          "Valutazione e adozione di soluzioni di intelligenza artificiale per aumentare efficacia, qualità e automazione delle attività tecniche",
+          "Innovazione dei processi di ingegneria del software, qualità, automazione e delivery",
+          "Introduzione e valutazione di strumenti e metodologie di sviluppo assistite da AI e agenti intelligenti",
           "Contributo tecnico operativo attraverso analisi di architetture e codice, prototipazione, sviluppo di automazioni e integrazione di modelli linguistici",
           "Governance di Azure DevOps, repository, pipeline e Software Configuration Management",
           "Coordinamento delle attività tra sviluppo, test, DevOps, Automation e Service",
@@ -98,6 +99,7 @@ const translations = {
           "Validazione software, QA, dimostrazioni e presentazioni tecniche",
         ],
       },
+      { title: "Software Developer", company: "Biesse", period: "2007 - Feb 2012", responsibilities: ["Sviluppo C++ in ambito CAD/CAM industriale, integrazione di tecnologie per lavorazioni a cinque assi, percorsi utensile, algoritmi geometrici e ottimizzazione delle prestazioni"] },
     ],
   },
 };
